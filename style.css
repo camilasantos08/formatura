@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#050816,#0f172a);
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+.contador{
+    text-align:center;
+}
+
+.tempo{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.tempo div{
+    background:rgba(255,255,255,.08);
+    padding:20px;
+    border-radius:15px;
+    min-width:100px;
+    backdrop-filter:blur(8px);
+}
+
+.tempo span{
+    font-size:45px;
+    font-weight:bold;
+    color:#FFD700;
+}
+
+small{
+    display:block;
+    margin-top:8px;
+}
